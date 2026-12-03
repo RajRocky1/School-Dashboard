@@ -3,7 +3,11 @@ import data from "./students.json";
 function getTotal(marks){
   return marks.maths + marks.science + marks.english + marks.social;
 }
-
+function getPercentage(marks){
+  const maxTotal = data.subjects.length * marks.maxMarksPersubject;
+  const percentage = (getTotal(marks) / maxTotal) * 100;
+  return percentage.toFixed(2);
+}
 function App() {
 
   return (
@@ -20,6 +24,7 @@ function App() {
             <th>English</th>
             <th>Social</th>
             <th>Total</th>
+            <th>Percentage</th>
           </tr>
         </thead>
 
@@ -33,6 +38,7 @@ function App() {
               <td>{student.marks.english}</td>
               <td>{student.marks.social}</td>
               <td>{getTotal(student.marks)}</td>
+              <td>{getPercentage(student.marks)}%</td>
             </tr>
           ))}
         </tbody>
