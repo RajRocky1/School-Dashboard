@@ -1,4 +1,5 @@
 import data from "./students.json";
+import { useState } from "react";
 
 function getTotal(marks){
   return marks.maths + marks.science + marks.english + marks.social;
@@ -16,10 +17,18 @@ function getResult(marks){
 }
 
 function App() {
-
+  const [search, setSearch] = useState("");
+  const visibleStudents = data.students.filter((student) =>
+    student.name.toLowerCase().includes(search.trim().toLowerCase())
+  );
   return (
     <div>
       <h1>Student Marks Dashboard</h1>
+      <lable>
+        Search by Name:{" "}
+        <input
+          type="search" value={search} onChange={(event) => setSearch(event.target.value)}  placeholder="Enter a Student Name Here"/>
+      </lable>
 
       <table>
         <thead>
@@ -38,7 +47,7 @@ function App() {
         </thead>
 
         <tbody>
-          {data.students.map((student, index) => (
+          {visibleStudents.map((student, index) => (
             <tr key={student.id} className={getResult(student.marks).toLowerCase()}>
               <td>{index + 1}</td>
               <td>{student.name}</td>
