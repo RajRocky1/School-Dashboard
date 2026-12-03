@@ -8,6 +8,13 @@ function getPercentage(marks){
   const percentage = (getTotal(marks) / maxTotal) * 100;
   return percentage.toFixed(2);
 }
+function getResult(marks){  
+  const passed = data.subjects.every(
+    (subject) => marks[subject] >= data.passMarkPersubject
+  );
+  return passed ? "Pass" : "Fail";
+}
+
 function App() {
 
   return (
@@ -25,6 +32,7 @@ function App() {
             <th>Social</th>
             <th>Total</th>
             <th>Percentage</th>
+            <th>Result</th>
           </tr>
         </thead>
 
@@ -39,6 +47,7 @@ function App() {
               <td>{student.marks.social}</td>
               <td>{getTotal(student.marks)}</td>
               <td>{getPercentage(student.marks)}%</td>
+              <td>{getResult(student.marks)}</td>
             </tr>
           ))}
         </tbody>
