@@ -1,3 +1,4 @@
+import AddStudentForm from "./AddStudentForm";
 import Summary from "./Summary";
 import data from "./students.json";
 import { useState } from "react";
@@ -65,6 +66,11 @@ function App() {
   return (
     <div>
       <h1>Student Marks Dashboard</h1>
+      <AddStudentForm
+        classes={classes}
+        subjects={data.subjects}
+        maxMark={data.maxMarksPerSubject}
+      />
       <lable>
         Search by Name:{" "}
         <input
