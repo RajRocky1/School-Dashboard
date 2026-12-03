@@ -24,6 +24,7 @@ function App() {
       <table>
         <thead>
           <tr>
+            <th>ID</th>
             <th>Name</th>
             <th>Class</th>
             <th>Maths</th>
@@ -37,8 +38,9 @@ function App() {
         </thead>
 
         <tbody>
-          {data.students.map((student) => (
+          {data.students.map((student, index) => (
             <tr key={student.id} className={getResult(student.marks).toLowerCase()}>
+              <td>{index + 1}</td>
               <td>{student.name}</td>
               <td>{student.class}</td>
               <td>{student.marks.maths}</td>
