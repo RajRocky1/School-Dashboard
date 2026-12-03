@@ -1,15 +1,15 @@
 import data from "./students.json";
 import { useState } from "react";
 
-function getTotal(marks){
+function getTotal(marks) {
   return marks.maths + marks.science + marks.english + marks.social;
 }
-function getPercentage(marks){
+function getPercentage(marks) {
   const maxTotal = data.subjects.length * data.maxMarksPerSubject;
   const percentage = (getTotal(marks) / maxTotal) * 100;
   return percentage.toFixed(2);
 }
-function getResult(marks){  
+function getResult(marks) {
   const passed = data.subjects.every(
     (subject) => marks[subject] >= data.passMarkPerSubject
   );
@@ -17,18 +17,45 @@ function getResult(marks){
 }
 
 function App() {
+  // State to hold the search query
   const [search, setSearch] = useState("");
-  const visibleStudents = data.students.filter((student) =>
-    student.name.toLowerCase().includes(search.trim().toLowerCase())
-  );
+
+  // State to hold the selected class for filtering
+  const [selectedClass, setSelectedClass] = useState("");
+
+  // Get unique classes from the student data
+  const classes = [...new Set(data.students.map((student) => student.class))];
+
+  // Filter students based on search query and selected class
+  const visibleStudents = data.students.filter((student) => {
+    const matchesName = student.name.toLowerCase().includes(search.trim().toLowerCase());
+    const matchesClass = selectedClass === "" || student.class === selectedClass;
+
+    return matchesName && matchesClass;
+  });
   return (
     <div>
       <h1>Student Marks Dashboard</h1>
       <lable>
         Search by Name:{" "}
         <input
-          type="search" value={search} onChange={(event) => setSearch(event.target.value)}  placeholder="Enter a Student Name Here"/>
+          type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Enter a Student Name Here" />
       </lable>
+      
+      <label>
+        Class{" "}
+        <select
+          value={selectedClass}
+          onChange={(event) => setSelectedClass(event.target.value)}
+        >
+          <option value="">All classes</option>
+          {classes.map((className) => (
+            <option key={className} value={className}>
+              {className}
+            </option>
+          ))}
+        </select>
+      </label>
 
       <table>
         <thead>
