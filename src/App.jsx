@@ -18,6 +18,7 @@ function getResult(marks) {
 }
 
 function App() {
+  const [students, setStudents] = useState(data.students);
   // State to hold the search query
   const [search, setSearch] = useState("");
 
@@ -31,7 +32,7 @@ function App() {
   const classes = [...new Set(data.students.map((student) => student.class))];
 
   // Filter students based on search query and selected class
-  const visibleStudents = data.students.filter((student) => {
+  const visibleStudents = students.filter((student) => {
     const matchesName = student.name.toLowerCase().includes(search.trim().toLowerCase());
     const matchesClass = selectedClass === "" || student.class === selectedClass;
 
@@ -44,6 +45,12 @@ function App() {
 
   if (sortOrder === "Lowest total first") {
     visibleStudents.sort((a, b) => getTotal(a.marks) - getTotal(b.marks));
+  }
+
+  function deleteStudent(id) {
+    setStudents((currentStudents) =>
+      currentStudents.filter((student) => student.id !== id)
+    );
   }
 
   function changeSortOrder() {
@@ -101,6 +108,7 @@ function App() {
               <th>Total</th>
               <th>Percentage</th>
               <th>Result</th>
+              <th>Action</th>
             </tr>
           </thead>
 
@@ -117,6 +125,11 @@ function App() {
                 <td>{getTotal(student.marks)}</td>
                 <td>{getPercentage(student.marks)}%</td>
                 <td>{getResult(student.marks)}</td>
+                <td>
+                  <button type="button" onClick={() => deleteStudent(student.id)}>
+                    Delete
+                  </button>
+                </td>
               </tr>
             ))}
           </tbody>
