@@ -1,0 +1,342 @@
+{
+  "passMarkPerSubject": 35,
+  "maxMarksPerSubject": 100,
+  "subjects": [
+    "maths",
+    "science",
+    "english",
+    "social"
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Meera Nair",
+      "marks": {
+        "maths": 35,
+        "science": 35,
+        "english": 35,
+        "social": 35
+      },
+      "class": "8A"
+    },
+    {
+      "id": 2,
+      "name": "Rohan Gowda",
+      "marks": {
+        "maths": 98,
+        "science": 97,
+        "english": 99,
+        "social": 34
+      },
+      "class": "8A"
+    },
+    {
+      "id": 3,
+      "name": "Kavya O'Neil",
+      "marks": {
+        "maths": 100,
+        "science": 100,
+        "english": 100,
+        "social": 100
+      },
+      "class": "8B"
+    },
+    {
+      "id": 4,
+      "name": "diya reddy",
+      "marks": {
+        "maths": 0,
+        "science": 12,
+        "english": 20,
+        "social": 18
+      },
+      "class": "9A"
+    },
+    {
+      "id": 5,
+      "name": "Arjun Rao",
+      "marks": {
+        "maths": 70,
+        "science": 60,
+        "english": 80,
+        "social": 50
+      },
+      "class": "9A"
+    },
+    {
+      "id": 6,
+      "name": "Tara Iyer",
+      "marks": {
+        "maths": 60,
+        "science": 60,
+        "english": 70,
+        "social": 70
+      },
+      "class": "9B"
+    },
+    {
+      "id": 7,
+      "name": "Riya Patel",
+      "marks": {
+        "maths": 72,
+        "science": 58,
+        "english": 64,
+        "social": 66
+      },
+      "class": "8B"
+    },
+    {
+      "id": 8,
+      "name": "Krishna Nair",
+      "marks": {
+        "maths": 65,
+        "science": 66,
+        "english": 96,
+        "social": 68
+      },
+      "class": "9A"
+    },
+    {
+      "id": 9,
+      "name": "Harsh Sharma",
+      "marks": {
+        "maths": 89,
+        "science": 78,
+        "english": 81,
+        "social": 100
+      },
+      "class": "9B"
+    },
+    {
+      "id": 10,
+      "name": "Kabir Gowda",
+      "marks": {
+        "maths": 58,
+        "science": 50,
+        "english": 26,
+        "social": 59
+      },
+      "class": "8A"
+    },
+    {
+      "id": 11,
+      "name": "Ishita Shetty",
+      "marks": {
+        "maths": 55,
+        "science": 44,
+        "english": 22,
+        "social": 33
+      },
+      "class": "8A"
+    },
+    {
+      "id": 12,
+      "name": "Lakshmi Nair",
+      "marks": {
+        "maths": 75,
+        "science": 58,
+        "english": 83,
+        "social": 56
+      },
+      "class": "9A"
+    },
+    {
+      "id": 13,
+      "name": "Meera Shetty",
+      "marks": {
+        "maths": 59,
+        "science": 42,
+        "english": 71,
+        "social": 40
+      },
+      "class": "8A"
+    },
+    {
+      "id": 14,
+      "name": "Kavya Gowda",
+      "marks": {
+        "maths": 100,
+        "science": 100,
+        "english": 95,
+        "social": 100
+      },
+      "class": "9B"
+    },
+    {
+      "id": 15,
+      "name": "Tara Reddy",
+      "marks": {
+        "maths": 54,
+        "science": 58,
+        "english": 48,
+        "social": 79
+      },
+      "class": "9A"
+    },
+    {
+      "id": 16,
+      "name": "Dev Singh",
+      "marks": {
+        "maths": 83,
+        "science": 73,
+        "english": 59,
+        "social": 62
+      },
+      "class": "9B"
+    },
+    {
+      "id": 17,
+      "name": "Ananya Iyer",
+      "marks": {
+        "maths": 62,
+        "science": 57,
+        "english": 33,
+        "social": 35
+      },
+      "class": "9A"
+    },
+    {
+      "id": 18,
+      "name": "Krishna Iyer",
+      "marks": {
+        "maths": 100,
+        "science": 79,
+        "english": 80,
+        "social": 92
+      },
+      "class": "9B"
+    },
+    {
+      "id": 19,
+      "name": "Siddharth Rao",
+      "marks": {
+        "maths": 38,
+        "science": 55,
+        "english": 47,
+        "social": 37
+      },
+      "class": "9B"
+    },
+    {
+      "id": 20,
+      "name": "Riya Iyer",
+      "marks": {
+        "maths": 43,
+        "science": 36,
+        "english": 24,
+        "social": 21
+      },
+      "class": "9B"
+    },
+    {
+      "id": 21,
+      "name": "Diya Gowda",
+      "marks": {
+        "maths": 56,
+        "science": 63,
+        "english": 73,
+        "social": 73
+      },
+      "class": "9B"
+    },
+    {
+      "id": 22,
+      "name": "Kabir Nair",
+      "marks": {
+        "maths": 94,
+        "science": 100,
+        "english": 86,
+        "social": 77
+      },
+      "class": "9B"
+    },
+    {
+      "id": 23,
+      "name": "Lakshmi Reddy",
+      "marks": {
+        "maths": 87,
+        "science": 89,
+        "english": 79,
+        "social": 74
+      },
+      "class": "8A"
+    },
+    {
+      "id": 24,
+      "name": "Ananya Nair",
+      "marks": {
+        "maths": 55,
+        "science": 41,
+        "english": 72,
+        "social": 52
+      },
+      "class": "9A"
+    },
+    {
+      "id": 25,
+      "name": "Saanvi Sharma",
+      "marks": {
+        "maths": 56,
+        "science": 64,
+        "english": 53,
+        "social": 66
+      },
+      "class": "9A"
+    },
+    {
+      "id": 26,
+      "name": "Rohan Kulkarni",
+      "marks": {
+        "maths": 47,
+        "science": 53,
+        "english": 43,
+        "social": 43
+      },
+      "class": "9B"
+    },
+    {
+      "id": 27,
+      "name": "Aditya Rao",
+      "marks": {
+        "maths": 98,
+        "science": 76,
+        "english": 85,
+        "social": 77
+      },
+      "class": "8B"
+    },
+    {
+      "id": 28,
+      "name": "Reyansh Nair",
+      "marks": {
+        "maths": 47,
+        "science": 29,
+        "english": 32,
+        "social": 26
+      },
+      "class": "8B"
+    },
+    {
+      "id": 29,
+      "name": "Lakshmi Rao",
+      "marks": {
+        "maths": 59,
+        "science": 62,
+        "english": 71,
+        "social": 82
+      },
+      "class": "8B"
+    },
+    {
+      "id": 30,
+      "name": "Manav Reddy",
+      "marks": {
+        "maths": 79,
+        "science": 86,
+        "english": 63,
+        "social": 63
+      },
+      "class": "9B"
+    }
+  ]
+}
