@@ -4,13 +4,13 @@ function getTotal(marks){
   return marks.maths + marks.science + marks.english + marks.social;
 }
 function getPercentage(marks){
-  const maxTotal = data.subjects.length * marks.maxMarksPersubject;
+  const maxTotal = data.subjects.length * data.maxMarksPerSubject;
   const percentage = (getTotal(marks) / maxTotal) * 100;
   return percentage.toFixed(2);
 }
 function getResult(marks){  
   const passed = data.subjects.every(
-    (subject) => marks[subject] >= data.passMarkPersubject
+    (subject) => marks[subject] >= data.passMarkPerSubject
   );
   return passed ? "Pass" : "Fail";
 }
