@@ -83,7 +83,7 @@ function App() {
         Sort: {sortOrder}
       </button>
 
-      <Summary students={visibleStudents} getResult={getResult} />
+      <Summary students={visibleStudents} getResult={getResult} getTotal={getTotal} />
 
       {visibleStudents.length === 0 ? (
         <p>No students found</p>
