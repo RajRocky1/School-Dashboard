@@ -23,6 +23,9 @@ function App() {
   // State to hold the selected class for filtering
   const [selectedClass, setSelectedClass] = useState("");
 
+
+  const [sortOrder, setSortOrder] = useState("Original Order"); // State to hold the sort order
+
   // Get unique classes from the student data
   const classes = [...new Set(data.students.map((student) => student.class))];
 
@@ -33,6 +36,24 @@ function App() {
 
     return matchesName && matchesClass;
   });
+
+  if (sortOrder === "Highest total first") {
+    visibleStudents.sort((a, b) => getTotal(b.marks) - getTotal(a.marks));
+  }
+
+  if (sortOrder === "Lowest total first") {
+    visibleStudents.sort((a, b) => getTotal(a.marks) - getTotal(b.marks));
+  }
+
+  function changeSortOrder() {
+    if (sortOrder === "Original order") {
+      setSortOrder("Highest total first");
+    } else if (sortOrder === "Highest total first") {
+      setSortOrder("Lowest total first");
+    } else {
+      setSortOrder("Original order");
+    }
+  }
   return (
     <div>
       <h1>Student Marks Dashboard</h1>
@@ -41,7 +62,7 @@ function App() {
         <input
           type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Enter a Student Name Here" />
       </lable>
-      
+
       <label>
         Class{" "}
         <select
@@ -56,6 +77,10 @@ function App() {
           ))}
         </select>
       </label>
+      
+      <button type="button" onClick={changeSortOrder}>
+        Sort: {sortOrder}
+      </button>
 
       <table>
         <thead>
