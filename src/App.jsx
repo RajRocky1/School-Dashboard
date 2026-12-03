@@ -77,44 +77,48 @@ function App() {
           ))}
         </select>
       </label>
-      
+
       <button type="button" onClick={changeSortOrder}>
         Sort: {sortOrder}
       </button>
 
-      <table>
-        <thead>
-          <tr>
-            <th>ID</th>
-            <th>Name</th>
-            <th>Class</th>
-            <th>Maths</th>
-            <th>Science</th>
-            <th>English</th>
-            <th>Social</th>
-            <th>Total</th>
-            <th>Percentage</th>
-            <th>Result</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          {visibleStudents.map((student, index) => (
-            <tr key={student.id} className={getResult(student.marks).toLowerCase()}>
-              <td>{index + 1}</td>
-              <td>{student.name}</td>
-              <td>{student.class}</td>
-              <td>{student.marks.maths}</td>
-              <td>{student.marks.science}</td>
-              <td>{student.marks.english}</td>
-              <td>{student.marks.social}</td>
-              <td>{getTotal(student.marks)}</td>
-              <td>{getPercentage(student.marks)}%</td>
-              <td>{getResult(student.marks)}</td>
+      {visibleStudents.length === 0 ? (
+        <p>No students found</p>
+      ) : (
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Class</th>
+              <th>Maths</th>
+              <th>Science</th>
+              <th>English</th>
+              <th>Social</th>
+              <th>Total</th>
+              <th>Percentage</th>
+              <th>Result</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+
+          <tbody>
+            {visibleStudents.map((student, index) => (
+              <tr key={student.id} className={getResult(student.marks).toLowerCase()}>
+                <td>{index + 1}</td>
+                <td>{student.name}</td>
+                <td>{student.class}</td>
+                <td>{student.marks.maths}</td>
+                <td>{student.marks.science}</td>
+                <td>{student.marks.english}</td>
+                <td>{student.marks.social}</td>
+                <td>{getTotal(student.marks)}</td>
+                <td>{getPercentage(student.marks)}%</td>
+                <td>{getResult(student.marks)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
     </div>
   );
 }
