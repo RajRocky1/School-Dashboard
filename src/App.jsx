@@ -1,6 +1,11 @@
 import data from "./students.json";
 
+function getTotal(marks){
+  return marks.maths + marks.science + marks.english + marks.social;
+}
+
 function App() {
+
   return (
     <div>
       <h1>Student Marks Dashboard</h1>
@@ -14,6 +19,7 @@ function App() {
             <th>Science</th>
             <th>English</th>
             <th>Social</th>
+            <th>Total</th>
           </tr>
         </thead>
 
@@ -26,6 +32,7 @@ function App() {
               <td>{student.marks.science}</td>
               <td>{student.marks.english}</td>
               <td>{student.marks.social}</td>
+              <td>{getTotal(student.marks)}</td>
             </tr>
           ))}
         </tbody>
