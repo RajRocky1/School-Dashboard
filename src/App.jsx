@@ -1,3 +1,4 @@
+import Summary from "./Summary";
 import data from "./students.json";
 import { useState } from "react";
 
@@ -81,6 +82,8 @@ function App() {
       <button type="button" onClick={changeSortOrder}>
         Sort: {sortOrder}
       </button>
+
+      <Summary students={visibleStudents} />
 
       {visibleStudents.length === 0 ? (
         <p>No students found</p>
