@@ -61,3 +61,18 @@ function addStudent(details) {
   setSelectedClass("");
   setSortOrder("Original order");
 }
+
+#  5. What are props? Give an example from your code.
+=> Props are short from of properties which are arguments passed from parent component to child component, and these props are read-only inside the child component
+
+# in my code :  App.jsx is a parent component and passes props to child component AddStudentForm
+<AddStudentForm
+  classes={classes}
+  subjects={data.subjects}
+  maxMark={data.maxMarksPerSubject}
+  onAdd={addStudent} 
+/>
+
+# child component AddStudentForm 
+function AddStudentForm({ classes, subjects, maxMark, onAdd }) { : these are props got from parent component
+}
