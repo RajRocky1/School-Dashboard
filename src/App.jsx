@@ -48,6 +48,19 @@ function App() {
     visibleStudents.sort((a, b) => getTotal(a.marks) - getTotal(b.marks));
   }
 
+  function addStudent(details) {
+    const newStudent = { ...details, id: crypto.randomUUID() };
+
+    setStudents((currentStudents) => [...currentStudents, newStudent]);
+    setSearch("");
+    setSelectedClass("");
+    setSortOrder("Original order");
+  }
+  function addStudent(details) {
+    const newStudent = { ...details, id: crypto.randomUUID() };
+    setStudents((currentStudents) => [...currentStudents, newStudent]);
+  }
+
   function deleteStudent(id) {
     setStudents((currentStudents) =>
       currentStudents.filter((student) => student.id !== id)
@@ -70,6 +83,7 @@ function App() {
         classes={classes}
         subjects={data.subjects}
         maxMark={data.maxMarksPerSubject}
+        onAdd={addStudent}
       />
       <lable>
         Search by Name:{" "}
