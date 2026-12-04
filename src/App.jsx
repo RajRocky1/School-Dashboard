@@ -56,10 +56,6 @@ function App() {
     setSelectedClass("");
     setSortOrder("Original order");
   }
-  function addStudent(details) {
-    const newStudent = { ...details, id: crypto.randomUUID() };
-    setStudents((currentStudents) => [...currentStudents, newStudent]);
-  }
 
   function deleteStudent(id) {
     setStudents((currentStudents) =>
