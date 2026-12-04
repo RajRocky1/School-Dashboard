@@ -46,3 +46,18 @@ if (sortOrder === "Highest total first") {
   visibleStudents.sort((a, b) => getTotal(b.marks) - getTotal(a.marks));
 }
 
+# 4. Why shouldn't I use `array.push()` on state? What do I do instead?
+=> we cant use 'array.push' because it will modifies the original array, if we do so - when the array gets changed items in the array will get changed but the memory reerence will stay same - so it may not trigger a re -render 
+
+instead we can use spread operator -"..." this will create a new copy  of array, plus new items and passes to state setter function
+
+# code: 
+function addStudent(details) {
+  const newStudent = { ...details, id: crypto.randomUUID() }; -> this ... will create a new array
+
+# Creates a new array with all currentStudents followed by newStudent
+  setStudents((currentStudents) => [...currentStudents, newStudent]);
+  setSearch("");
+  setSelectedClass("");
+  setSortOrder("Original order");
+}
