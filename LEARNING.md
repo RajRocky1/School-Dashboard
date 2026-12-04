@@ -26,4 +26,23 @@ and each item will be rendred , so react need a 'key prop' element because react
   </tr>
 ))}
 
-in my code - student.id is a key 
+# in my code - student.id is a key 
+
+
+#  3. What is the difference between `.filter()` and `.sort()`, and which one changes the original array?
+=> the main difference between .filter() and .sort() is -
+.filter() = will select a subset of array elements which satisfies the conditions and returns a new array
+# In my code:
+# .filter() creates a new array of matching students without changing 'students'
+const visibleStudents = students.filter((student) => {
+  const matchesName = student.name.toLowerCase().includes(search.trim().toLowerCase());
+  const matchesClass = selectedClass === "" || student.class === selectedClass;
+
+  return matchesName && matchesClass;
+});
+
+# .sort() reorders and changes 'visibleStudents'  
+if (sortOrder === "Highest total first") {
+  visibleStudents.sort((a, b) => getTotal(b.marks) - getTotal(a.marks));
+}
+
