@@ -76,3 +76,8 @@ function addStudent(details) {
 # child component AddStudentForm 
 function AddStudentForm({ classes, subjects, maxMark, onAdd }) { : these are props got from parent component
 }
+
+# 6. One thing that confused you, and how you figured it out.
+=> one major thing is - the percentage column showed NaN% , 
+at that time im really unaware of what is NaN - and i figured it - its Not a Number..
+then i got to know whats im doing wrong, i was taking it from the student marks then i changed it to data.maxMarksPerSubject. then it get resolved.

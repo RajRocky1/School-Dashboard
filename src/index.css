@@ -41,3 +41,107 @@ form button {
   font: inherit;
   min-width: 0;
 }
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #243247;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+input,
+select,
+button {
+  padding: 7px 10px;
+  border: 1px solid #b8c4d1;
+  border-radius: 5px;
+  font: inherit;
+}
+
+button {
+  background: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #edf2f7;
+}
+
+form button {
+  background: #245da8;
+  color: white;
+}
+
+form button:hover {
+  background: #194a89;
+}
+
+/* Search, class filter and sort button */
+#root > div > label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 12px 8px 0;
+}
+
+/* Summary */
+section {
+  margin: 12px 0 18px;
+  padding: 14px 18px;
+  border: 1px solid #d7dfe8;
+  border-radius: 8px;
+  background: white;
+}
+
+section h2 {
+  margin: 0 0 6px;
+}
+
+section p {
+  display: inline-block;
+  margin: 3px 20px 3px 0;
+}
+
+/* Marks table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #d7dfe8;
+  text-align: left;
+}
+
+thead {
+  background: #263c54;
+  color: white;
+}
+
+td button {
+  padding: 3px 8px;
+  color: #842c2c;
+}
