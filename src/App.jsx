@@ -114,7 +114,7 @@ function App() {
         <table>
           <thead>
             <tr>
-              <th>ID</th>
+              <th>#</th>
               <th>Name</th>
               <th>Class</th>
               <th>Maths</th>

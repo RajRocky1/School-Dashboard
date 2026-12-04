@@ -1,16 +1,22 @@
-# React + Vite
+# Student Marks Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I built this dashboard using React, Vite, and JavaScript. It reads the starting marks from `src/students.json`. A student passes when they score at least 35 in every subject.
 
-Currently, two official plugins are available:
+![Student Marks Dashboard showing the class summary and marks table](./dashboard.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run the project
 
-## React Compiler
+Open a terminal in the project folder and run:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Open the local URL printed in the terminal.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Using the dashboard
+
+- Search by student name or choose a class. The summary updates to show the pass count, fail count, average total, and topper for the students on screen.
+- Click the sort button to cycle through highest total, lowest total, and original order.
+- Use the form to add a student or the Delete button to remove one. Refreshing the page restores the original student data.
