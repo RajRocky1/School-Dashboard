@@ -1,12 +1,29 @@
 # My learning notes
 
-##  How I display the student names?
-i displayed student list using .map()
-where it creates a new array of student list, and hands it to react to render the student list .
 
-## why key = id 
-Because name might not be unique but ids be unique so i used it as a key to render the student list 
+# answers in my own words for questions listed in Brief.md
+# 1. What is `useState`, and why can't I just change a normal variable?
+=> useState is a React Hook that stores a component data - whenever the data get changed react re renders it.
+why can't I just change a normal variable because - normal variable's value resets on every re-render , a change of data in normal variable does not trigger a re-render, it will only gets updated in memory
+# code :
+const [sortOrder, setSortOrder] = useState("Original Order");
 
-## ##  What is useState, and why did I use it for search?
-I used 'useState' to hold the value typed in search bar. When I type 'Name', the setSearch() executes and React renders the component again. Then filter() use the same text to display matching results. 
-if i use normal variable , it wouldn’t tell React to update the table.
+function changeSortOrder() {
+  # Updating state schedules a re-render with the new sortOrder
+  setSortOrder("Highest total first");
+}
+
+# 2. What does `.map()` do, and why does each item need a `key`?
+=> .map() will returns a new array without changing the original array usually in JSX  format.
+and each item will be rendred , so react need a 'key prop' element because react can uniquely identify each item like - which is changes, updated, added or removed.
+
+# code :
+{visibleStudents.map((student, index) => (
+  <tr key={student.id} className={getResult(student.marks).toLowerCase()}>
+    <td>{index + 1}</td>
+    <td>{student.name}</td>
+    <td>{getTotal(student.marks)}</td>
+  </tr>
+))}
+
+in my code - student.id is a key 
